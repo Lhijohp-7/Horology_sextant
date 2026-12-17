@@ -1,14 +1,16 @@
 
-url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@400;600;700&display=swap');
 
 * {
-  box-sizing: border-box(90
+  box-sizing: border-box;
+}
+
 body {
-  margin: 
-  min-height: 100vh
+  margin: 0;
+  min-height: 100vh;
   padding: 20px;
   display: flex;
-  justify-content: center
+  justify-content: center;
   align-items: center;
   background: radial-gradient(circle at top, #173b52, #07121f 65%);
   color: #e9f8ff;
