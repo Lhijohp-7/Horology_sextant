@@ -4,49 +4,82 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#180f20">
   <title>G1133: Horology Sextant</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="game-shell">
-    <header class="topbar">
-      <div>
-        <p class="eyebrow">CHRONO NAVIGATION SYSTEM</p>
-        <h1>G1133 <span>HOROLOGY SEXTANT</span></h1>
+  <main class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon">⏱</div>
+        <div>
+          <p class="kicker">THE CHRONOMANCER'S CHRONICLE</p>
+          <h1>HOROLOGY <span>SEXTANT</span></h1>
+        </div>
       </div>
-      <div class="level-box">LEVEL <strong id="level">1</strong>/5</div>
+      <button id="pauseBtn" class="pause-btn" aria-label="Pause game">Ⅱ</button>
     </header>
 
-    <section class="hud">
-      <div class="stat"><span> MIRROR SHARDS</span><strong id="shards">0 / 3</strong></div>
-      <div class="stat"><span>ESCAPEMENT</span><strong id="escapement">READY</strong></div>
-      <div class="stat"><span>SEA CURRENT</span><strong id="current">EAST</strong></div>
+    <section class="status">
+      <div><small>CHAPTER</small><strong id="levelLabel">01 / 05</strong></div>
+      <div><small>MIRROR ALIGNMENT</small><strong id="mirrorLabel">0 / 2</strong></div>
+      <div><small>GEAR ACTIVATIONS</small><strong id="gearLabel">0 / 3</strong></div>
+      <div><small>TIME</small><strong id="timerLabel">00:00</strong></div>
     </section>
 
-    <div class="canvas-wrap">
-      <canvas id="gameCanvas" width="900" height="540"></canvas>
-      <div id="overlay" class="overlay">
-        <div class="panel">
-          <p class="eyebrow">A CLOCKWORK OCEAN ADVENTURE</p>
-          <h2 id="overlayTitle">HOROLOGY<br>SEXTANT</h2>
-          <p id="overlayText">Navigate the dangerous sea lanes. Collect all three mirror shards and reach the lighthouse.</p>
-          <button id="mainButton">START VOYAGE</button>
-        </div>
-      </div>
-    </div>
-
-    <section class="bottom">
-      <p id="message">Navigate carefully. The ocean has its own rhythm.</p>
-      <div class="controls">
-        <button class="move" data-dir="up">▲</button>
+    <section class="game-card">
+      <div class="scene-heading">
         <div>
-          <button class="move" data-dir="left">◀</button>
-          <button class="move" data-dir="down">▼</button>
-          <button class="move" data-dir="right">▶</button>
+          <p class="kicker" id="chapterName">THE FIRST ALIGNMENT</p>
+          <p id="objective">Align the horizon mirrors and open the sea gate.</p>
+        </div>
+        <div class="companion" title="Tick, your clockwork companion">⚙️</div>
+      </div>
+
+      <div class="canvas-frame">
+        <canvas id="game" width="900" height="540" aria-label="Horology Sextant game board"></canvas>
+        <div id="screen" class="screen">
+          <div class="screen-card">
+            <div class="screen-symbol" id="screenSymbol">✧</div>
+            <p class="kicker" id="screenKicker">A CLOCKWORK ADVENTURE</p>
+            <h2 id="screenTitle">THE LOST<br>HORIZON</h2>
+            <p id="screenText">A mysterious clock has stopped. Guide Mira through five mechanical sea trials, align the mirrors and restore the ancient sextant.</p>
+            <button id="screenButton" class="primary-btn">BEGIN VOYAGE <span>→</span></button>
+          </div>
         </div>
       </div>
-      <p class="help">KEYBOARD: WASD / ARROW KEYS · MOBILE: USE THE ARROWS</p>
+
+      <div class="legend">
+        <span>✦ Mirror</span>
+        <span>⌁ Moving shoal</span>
+        <span>⚙ Gear conveyor</span>
+        <span>✺ Mainspring</span>
+        <span>☼ Exit beacon</span>
+      </div>
     </section>
+
+    <section class="controls-area">
+      <div class="control-info">
+        <strong>YOUR CONTROLS</strong>
+        <span>Move · Align · Activate</span>
+      </div>
+      <div class="mobile-controls">
+        <div class="direction-pad">
+          <button data-move="up" aria-label="Move up">▲</button>
+          <button data-move="left" aria-label="Move left">◀</button>
+          <button data-move="down" aria-label="Move down">▼</button>
+          <button data-move="right" aria-label="Move right">▶</button>
+        </div>
+        <div class="action-pad">
+          <button id="rotateBtn"><span>✧</span> ROTATE MIRROR</button>
+          <button id="gearBtn"><span>⚙</span> ACTIVATE GEAR</button>
+        </div>
+      </div>
+      <p class="keyboard-help">KEYBOARD: ARROWS / WASD · E: ROTATE MIRROR · SPACE: ACTIVATE GEAR</p>
+    </section>
+
+    <footer>G1133 · HOROLOGY SEXTANT <span>✦</span> RESTORE THE HORIZON</footer>
   </main>
   <script src="script.js"></script>
 </body>
