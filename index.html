@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G1133: Horology Sextant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">CHRONO NAVIGATION SYSTEM</p>
+        <h1>G1133 <span>HOROLOGY SEXTANT</span></h1>
+      </div>
+      <div class="level-box">LEVEL <strong id="level">1</strong>/5</div>
+    </header>
+
+    <section class="hud">
+      <div class="stat"><span> MIRROR SHARDS</span><strong id="shards">0 / 3</strong></div>
+      <div class="stat"><span>ESCAPEMENT</span><strong id="escapement">READY</strong></div>
+      <div class="stat"><span>SEA CURRENT</span><strong id="current">EAST</strong></div>
+    </section>
+
+    <div class="canvas-wrap">
+      <canvas id="gameCanvas" width="900" height="540"></canvas>
+      <div id="overlay" class="overlay">
+        <div class="panel">
+          <p class="eyebrow">A CLOCKWORK OCEAN ADVENTURE</p>
+          <h2 id="overlayTitle">HOROLOGY<br>SEXTANT</h2>
+          <p id="overlayText">Navigate the dangerous sea lanes. Collect all three mirror shards and reach the lighthouse.</p>
+          <button id="mainButton">START VOYAGE</button>
+        </div>
+      </div>
+    </div>
+
+    <section class="bottom">
+      <p id="message">Navigate carefully. The ocean has its own rhythm.</p>
+      <div class="controls">
+        <button class="move" data-dir="up">▲</button>
+        <div>
+          <button class="move" data-dir="left">◀</button>
+          <button class="move" data-dir="down">▼</button>
+          <button class="move" data-dir="right">▶</button>
+        </div>
+      </div>
+      <p class="help">KEYBOARD: WASD / ARROW KEYS · MOBILE: USE THE ARROWS</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
