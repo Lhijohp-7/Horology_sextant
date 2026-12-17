@@ -4,7 +4,7 @@ const ctx = canvas.getContext("2d");
 
 const CELL = 
 const COLS = 1
-const ROWS = 9
+const ROWS = 
 
 const ui = {
   level: document.getElementById("level"),
