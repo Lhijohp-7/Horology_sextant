@@ -2,7 +2,7 @@
 url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@400;600;700&display=swap');
 
 * {
-  box-sizing: border-box;
+  box-sizing: border-box(90)
 }
 
 body {
